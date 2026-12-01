@@ -20,6 +20,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0015-3sum](https://github.com/MohitJaiswal2507/DSA/tree/master/0015-3sum) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/MohitJaiswal2507/DSA/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/MohitJaiswal2507/DSA/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0061-rotate-list](https://github.com/MohitJaiswal2507/DSA/tree/master/0061-rotate-list) |
@@ -75,6 +76,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/MohitJaiswal2507/DSA/tree/master/0015-3sum) |
 | [0047-permutations-ii](https://github.com/MohitJaiswal2507/DSA/tree/master/0047-permutations-ii) |
 | [0049-group-anagrams](https://github.com/MohitJaiswal2507/DSA/tree/master/0049-group-anagrams) |
 | [0148-sort-list](https://github.com/MohitJaiswal2507/DSA/tree/master/0148-sort-list) |
@@ -121,6 +123,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/MohitJaiswal2507/DSA/tree/master/0001-two-sum) |
+| [0015-3sum](https://github.com/MohitJaiswal2507/DSA/tree/master/0015-3sum) |
 | [0037-sudoku-solver](https://github.com/MohitJaiswal2507/DSA/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/MohitJaiswal2507/DSA/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/MohitJaiswal2507/DSA/tree/master/0040-combination-sum-ii) |
