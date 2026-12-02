@@ -20,6 +20,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/MohitJaiswal2507/DSA/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/MohitJaiswal2507/DSA/tree/master/0015-3sum) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/MohitJaiswal2507/DSA/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/MohitJaiswal2507/DSA/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
@@ -123,6 +124,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/MohitJaiswal2507/DSA/tree/master/0001-two-sum) |
+| [0011-container-with-most-water](https://github.com/MohitJaiswal2507/DSA/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/MohitJaiswal2507/DSA/tree/master/0015-3sum) |
 | [0037-sudoku-solver](https://github.com/MohitJaiswal2507/DSA/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/MohitJaiswal2507/DSA/tree/master/0039-combination-sum) |
@@ -209,6 +211,7 @@
 ## Greedy
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/MohitJaiswal2507/DSA/tree/master/0011-container-with-most-water) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/MohitJaiswal2507/DSA/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 ## Design
 |  |
