@@ -24,6 +24,7 @@
 | [0015-3sum](https://github.com/MohitJaiswal2507/DSA/tree/master/0015-3sum) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/MohitJaiswal2507/DSA/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/MohitJaiswal2507/DSA/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0042-trapping-rain-water](https://github.com/MohitJaiswal2507/DSA/tree/master/0042-trapping-rain-water) |
 | [0061-rotate-list](https://github.com/MohitJaiswal2507/DSA/tree/master/0061-rotate-list) |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/MohitJaiswal2507/DSA/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0125-valid-palindrome](https://github.com/MohitJaiswal2507/DSA/tree/master/0125-valid-palindrome) |
@@ -48,6 +49,7 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/MohitJaiswal2507/DSA/tree/master/0020-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/MohitJaiswal2507/DSA/tree/master/0042-trapping-rain-water) |
 | [0225-implement-stack-using-queues](https://github.com/MohitJaiswal2507/DSA/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/MohitJaiswal2507/DSA/tree/master/0232-implement-queue-using-stacks) |
 | [0234-palindrome-linked-list](https://github.com/MohitJaiswal2507/DSA/tree/master/0234-palindrome-linked-list) |
@@ -114,6 +116,7 @@
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/MohitJaiswal2507/DSA/tree/master/0022-generate-parentheses) |
+| [0042-trapping-rain-water](https://github.com/MohitJaiswal2507/DSA/tree/master/0042-trapping-rain-water) |
 | [0338-counting-bits](https://github.com/MohitJaiswal2507/DSA/tree/master/0338-counting-bits) |
 | [0509-fibonacci-number](https://github.com/MohitJaiswal2507/DSA/tree/master/0509-fibonacci-number) |
 ## Memoization
@@ -129,6 +132,7 @@
 | [0037-sudoku-solver](https://github.com/MohitJaiswal2507/DSA/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/MohitJaiswal2507/DSA/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/MohitJaiswal2507/DSA/tree/master/0040-combination-sum-ii) |
+| [0042-trapping-rain-water](https://github.com/MohitJaiswal2507/DSA/tree/master/0042-trapping-rain-water) |
 | [0046-permutations](https://github.com/MohitJaiswal2507/DSA/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/MohitJaiswal2507/DSA/tree/master/0047-permutations-ii) |
 | [0049-group-anagrams](https://github.com/MohitJaiswal2507/DSA/tree/master/0049-group-anagrams) |
@@ -234,6 +238,7 @@
 ## Monotonic Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/MohitJaiswal2507/DSA/tree/master/0042-trapping-rain-water) |
 | [0496-next-greater-element-i](https://github.com/MohitJaiswal2507/DSA/tree/master/0496-next-greater-element-i) |
 ## Heap (Priority Queue)
 |  |
